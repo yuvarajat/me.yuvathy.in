@@ -26,7 +26,7 @@ async function readJson(url, headers) {
     redirect: 'error',
     signal: AbortSignal.timeout(12_000),
   });
-  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  if (!response.ok) throw new Error(`HTTP ${response.status}`, { cause: response.status });
   return response.json();
 }
 
@@ -76,11 +76,34 @@ async function readYouTube(apiKey, videoIds) {
   };
 }
 
+async function readInstagramProfile(headers) {
+  const api = 'https://graph.facebook.com/v27.0/';
+  const assignedUrl = new URL('me/assigned_instagram_accounts', api);
+  assignedUrl.searchParams.set('fields', 'id,username');
+  let assigned;
+  try {
+    assigned = await readJson(assignedUrl, headers);
+  } catch (error) {
+    if (![400, 401, 403].includes(error.cause)) throw error;
+    // Existing Instagram Login apps use a different token and API host.
+    const legacyUrl = new URL('https://graph.instagram.com/v27.0/me');
+    legacyUrl.searchParams.set('fields', 'username,followers_count');
+    const profile = await readJson(legacyUrl, headers);
+    return Array.isArray(profile.data) ? profile.data[0] : profile;
+  }
+
+  const account = assigned.data?.find(({ username }) => username?.toLowerCase() === instagramHandle);
+  if (typeof account?.id !== 'string' || !/^\d+$/.test(account.id)) {
+    throw new Error('The Meta token has no access to the expected Instagram account');
+  }
+  const profileUrl = new URL(account.id, api);
+  profileUrl.searchParams.set('fields', 'username,followers_count');
+  return readJson(profileUrl, headers);
+}
+
 async function readInstagram(token) {
-  const url = new URL('https://graph.instagram.com/v27.0/me');
-  url.searchParams.set('fields', 'username,followers_count');
-  const account = await readJson(url, { Authorization: `Bearer ${token}` });
-  if (account.username?.toLowerCase() !== instagramHandle) {
+  const account = await readInstagramProfile({ Authorization: `Bearer ${token}` });
+  if (account?.username?.toLowerCase() !== instagramHandle) {
     throw new Error('Instagram returned a different account');
   }
   const followers = parseCount(account.followers_count);
