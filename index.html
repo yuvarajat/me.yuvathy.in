@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Yuvathy ✨ | Little Star, Big Smiles — me.yuvathy.in</title>
-  <meta name="description" content="Say hi to Yuvathy! Mini vlogs, 122K+ viral smiles, 30 Days Baby Food adventures & the little name behind Yuvathy Technologies (yuvathy.in)." />
+  <meta name="description" content="Say hi to Yuvathy! Mini vlogs, viral smiles, 30 Days Baby Food adventures & the little name behind Yuvathy Technologies (yuvathy.in)." />
   <meta name="keywords" content="Yuvathy, Yuvathy With Bharathy, me.yuvathy.in, Yuvathy Technologies, yuvathy.in, Bengaluru, Baby Vlogs, Baby Food Series" />
   <meta name="author" content="Yuvathy &amp; Bharathy · Yuvathy Technologies" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -20,61 +20,41 @@
   <meta property="og:url" content="https://me.yuvathy.in/" />
   <meta property="og:title" content="Hi, I'm Yuvathy! ✨ — Little Star, Big Smiles" />
   <meta property="og:description" content="Tiny smiles, messy noodles &amp; big giggles — plus the little name behind Yuvathy Technologies (yuvathy.in)." />
-  <meta property="og:image" content="https://me.yuvathy.in/assets/social/home.jpg" />
-  <meta property="og:image:secure_url" content="https://me.yuvathy.in/assets/social/home.jpg" />
+  <meta property="og:image" content="https://me.yuvathy.in/assets/social/meet-yuvathy.jpg" />
+  <meta property="og:image:secure_url" content="https://me.yuvathy.in/assets/social/meet-yuvathy.jpg" />
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Hi, I'm Yuvathy! Standing oil-painted portrait of baby Yuvathy waving hi in blue and gold pattu pavadai, featuring 289K+ Views, 34 Shorts, and Yuvathy Technologies (yuvathy.in)." />
+  <meta property="og:image:alt" content="Hi, I'm Yuvathy! Oil-painted portrait of Yuvathy waving in a blue and gold pattu pavadai." />
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Hi, I'm Yuvathy! ✨ — me.yuvathy.in" />
   <meta name="twitter:description" content="Tiny smiles, messy noodles &amp; big giggles — plus the little name behind Yuvathy Technologies (yuvathy.in)." />
-  <meta name="twitter:image" content="https://me.yuvathy.in/assets/social/home.jpg" />
-  <meta name="twitter:image:alt" content="Hi, I'm Yuvathy! Standing oil-painted portrait of baby Yuvathy waving hi, featuring 289K+ Views, 34 Shorts, and Yuvathy Technologies (yuvathy.in)." />
+  <meta name="twitter:image" content="https://me.yuvathy.in/assets/social/meet-yuvathy.jpg" />
+  <meta name="twitter:image:alt" content="Hi, I'm Yuvathy! Oil-painted portrait of Yuvathy waving in a blue and gold pattu pavadai." />
 
   <!-- Icons -->
-  <link rel="icon" type="image/png" href="assets/images/yuvathy-tech-logo.png" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="assets/images/ig-avatar.jpg" />
 
   <!-- Fonts: Plus Jakarta Sans + Instrument Serif + Fredoka -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400..800&display=optional" rel="stylesheet" media="print" onload="this.media='all'" />
 
   <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <!-- Preloader Curtain -->
-  <div class="preloader" id="preloader" aria-hidden="true">
-    <div class="preloader-inner">
-      <div class="preloader-avatar-wrap">
-        <img src="assets/images/hero-oil-1.png" alt="" class="preloader-avatar" />
-        <span class="preloader-wave-badge">👋</span>
-      </div>
-      <div class="preloader-wordmark">
-        <span>Y</span><span>u</span><span>v</span><span>a</span><span>t</span><span>h</span><span>y</span><span class="dot">.</span>
-      </div>
-      <div class="preloader-bar"><div class="preloader-progress" id="preloaderProgress"></div></div>
-    </div>
-  </div>
-
-  <!-- Ambient Motion Canvas (Floating bokeh, stars & tap-burst confetti) -->
-  <canvas id="fxCanvas" class="fx-canvas" aria-hidden="true"></canvas>
-
-  <!-- Custom Magnetic Cursor -->
-  <div class="custom-cursor" id="customCursor" aria-hidden="true">
-    <span class="cursor-ring"></span>
-    <span class="cursor-label" id="cursorLabel"></span>
-  </div>
+  <canvas id="fxCanvas" class="fx-canvas" aria-hidden="true" hidden></canvas>
 
   <!-- Floating Glass Header -->
   <header class="site-header" id="siteHeader">
     <nav class="nav-pill" aria-label="Main navigation">
-      <a href="#top" class="brand-chip magnetic" data-cursor="Top ✨">
+      <a href="#top" class="brand-chip">
         <span class="brand-avatar-ring">
-          <img src="assets/images/ig-avatar.jpg" alt="Yuvathy portrait" />
+          <img src="assets/images/ig-avatar.jpg" alt="Yuvathy portrait" width="150" height="150" decoding="async" />
         </span>
         <span class="brand-text">
           <strong>me.yuvathy<span class="accent">.in</span></strong>
@@ -86,19 +66,19 @@
         <a href="#foodie" class="nav-link">Foodie Series</a>
         <a href="#milestones" class="nav-link">Milestones</a>
         <a href="#yuvathy-tech" class="nav-link nav-link-tech">
-          <img src="assets/images/yuvathy-tech-logo.png" alt="" class="mini-logo" />
+          <img src="assets/images/yuvathy-tech-logo.webp" alt="" class="mini-logo" width="350" height="350" decoding="async" />
           Yuvathy.in
         </a>
       </div>
 
       <div class="nav-actions">
-        <button class="icon-btn magnetic" id="soundToggle" type="button" aria-label="Toggle sound effects" title="Toggle cute sound FX" data-cursor="FX">
+        <button class="icon-btn" id="soundToggle" type="button" aria-label="Sound effects" aria-pressed="false" title="Toggle cute sound FX">
           <span class="sound-waves" id="soundIcon">🔇</span>
         </button>
-        <button class="icon-btn magnetic" id="themeToggle" type="button" aria-label="Toggle Daydream / Starlight theme" title="Switch theme" data-cursor="Theme">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Daydream theme" aria-pressed="false" title="Switch theme">
           <span id="themeIcon">☀️</span>
         </button>
-        <a href="https://www.youtube.com/@YuvathyWithBharathy" target="_blank" rel="noopener noreferrer" class="cta-mini magnetic" data-cursor="Watch ▶">
+        <a href="https://www.youtube.com/@yuvathy_with_bharathy" target="_blank" rel="noopener noreferrer" class="cta-mini">
           <span>Subscribe</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
         </a>
@@ -119,12 +99,12 @@
 
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="hero-eyebrow reveal-hero">
+          <div class="hero-eyebrow">
             <span class="pulse-dot"></span>
-            <span>Bengaluru · Mini Creator · 289K+ Views</span>
+            <span>Bengaluru · Mini Creator · <span data-stat="youtube.views" data-compact>319.5K</span> Views</span>
           </div>
 
-          <h1 class="hero-title reveal-hero">
+          <h1 class="hero-title">
             <span class="line-wrap"><span class="line-inner">Hi, I’m</span></span>
             <span class="line-wrap">
               <span class="line-inner hero-name">
@@ -134,13 +114,13 @@
             </span>
           </h1>
 
-          <p class="hero-subtitle reveal-hero">
+          <p class="hero-subtitle">
             Tiny smiles, messy noodles &amp; big giggles — plus the little name behind
             <a href="#yuvathy-tech" class="inline-tech-link">Yuvathy Technologies</a>.
           </p>
 
-          <div class="hero-cta-row reveal-hero">
-            <button type="button" class="btn-primary magnetic" id="waveBackBtn" data-cursor="Wave! 👋">
+          <div class="hero-cta-row">
+            <button type="button" class="btn-primary" id="waveBackBtn">
               <span class="btn-glow"></span>
               <span class="btn-content">
                 <span class="wave-emoji">👋</span>
@@ -149,35 +129,36 @@
               </span>
             </button>
 
-            <button type="button" class="btn-glass magnetic play-short-trigger" data-video-id="pdGeLOTKl58" data-title="Her Smile 🥺🩷 — 122K+ Views" data-cursor="Play ▶">
+            <button type="button" class="btn-glass play-short-trigger" data-video-id="pdGeLOTKl58" data-title="Her Smile 🥺🩷" aria-haspopup="dialog">
               <span class="play-circle">▶</span>
-              <span>122K Viral Smile</span>
+              <span><span data-stat="youtube.shorts.pdGeLOTKl58.views" data-compact>122K</span> Viral Smile</span>
             </button>
           </div>
 
           <!-- Compact Metric Chips -->
-          <div class="hero-metrics reveal-hero">
+          <div class="hero-metrics">
             <div class="metric-chip">
-              <strong class="counter" data-target="289" data-suffix="K+">0</strong>
+              <strong data-stat="youtube.views">319,487</strong>
               <span>YouTube Views</span>
             </div>
             <div class="metric-chip">
-              <strong class="counter" data-target="573" data-suffix="+">0</strong>
+              <strong data-stat="instagram.followers">881</strong>
               <span>Insta Fam</span>
             </div>
             <div class="metric-chip">
-              <strong class="counter" data-target="34" data-suffix="">0</strong>
-              <span>Mini Shorts</span>
+              <strong data-stat="youtube.uploads">39</strong>
+              <span>YouTube Videos</span>
             </div>
           </div>
         </div>
 
         <!-- RIGHT: STANDING OIL-PAINTED WAVING MOTION GRAPHIC -->
-        <div class="hero-stage reveal-hero" id="heroStage">
+        <div class="hero-stage" id="heroStage">
           <div class="orbit-ring orbit-ring-1" aria-hidden="true"></div>
           <div class="orbit-ring orbit-ring-2" aria-hidden="true"></div>
 
-          <div class="wave-portrait-card oil-stage-card" id="wavePortraitCard" role="button" tabindex="0" aria-label="Oil-painted Yuvathy standing and waving hi! Click to wave back" data-cursor="Say Hi! 👋">
+          <div class="wave-portrait-card" id="wavePortraitCard">
+            <button type="button" class="portrait-wave-button" id="portraitWaveBtn" aria-label="Wave back to Yuvathy"></button>
             <div class="oil-backdrop-glow" aria-hidden="true"></div>
 
             <!-- Rotating Painterly Brushstroke Halo Ring -->
@@ -201,11 +182,19 @@
 
             <!-- Full-Body Standing Oil-Painted Motion Frames (No Background!) -->
             <div class="oil-figure-stage">
-              <img src="assets/images/hero-oil-1.png" alt="Oil-painted standing Yuvathy waving hi" class="hero-star-photo wave-pose is-active" data-pose="0" decoding="sync" />
-              <img src="assets/images/hero-oil-2.png" alt="Oil-painted standing Yuvathy waving cheerfully with a big smile" class="hero-star-photo wave-pose" data-pose="1" decoding="sync" />
+              <img class="wave-pose" src="assets/images/hero-oil-1.webp"
+                srcset="assets/images/hero-oil-1-432.webp 432w, assets/images/hero-oil-1.webp 864w"
+                sizes="(max-width: 340px) 84vw, (max-width: 400px) 286px, (max-width: 720px) 330px, 410px"
+                width="864" height="1152" alt="Oil-painted portrait of Yuvathy standing and waving hi" fetchpriority="high" decoding="async" />
+              <template id="wavePoseTemplate">
+                <img class="wave-pose wave-pose-alt" src="assets/images/hero-oil-2.webp"
+                  srcset="assets/images/hero-oil-2-432.webp 432w, assets/images/hero-oil-2.webp 864w"
+                  sizes="(max-width: 340px) 84vw, (max-width: 400px) 286px, (max-width: 720px) 330px, 410px"
+                  width="864" height="1152" alt="" fetchpriority="low" decoding="async" />
+              </template>
             </div>
 
-            <!-- Kinetic Hello Arcs right beside her waving hand -->
+            <!-- Hello Arcs right beside her waving hand -->
             <svg class="hand-wave-arcs" viewBox="0 0 70 70" fill="none" aria-hidden="true">
               <path d="M46 50C32 42 22 30 18 16" stroke="#FFD166" stroke-width="3.5" stroke-linecap="round" class="hw-arc hw-1" />
               <path d="M56 42C44 35 35 24 31 10" stroke="#FF7EB3" stroke-width="3" stroke-linecap="round" class="hw-arc hw-2" />
@@ -226,7 +215,7 @@
               </div>
             </div>
 
-            <!-- Kinetic Floating SVG Sparkles -->
+            <!-- SVG Sparkles -->
             <svg class="hero-doodles" viewBox="0 0 440 540" fill="none" aria-hidden="true">
               <path d="M48 92L54 106L68 112L54 118L48 132L42 118L28 112L42 106Z" fill="#FFD166" class="doodle-star ds-1" />
               <path d="M388 128L393 139L404 144L393 149L388 160L383 149L372 144L383 139Z" fill="#FF7EB3" class="doodle-star ds-2" />
@@ -242,33 +231,33 @@
               <span class="bubble-text" id="bubbleText">Hiii! Welcome 👋✨</span>
             </div>
 
-            <!-- Orbiting Floating Sticker Badges -->
-            <div class="sticker-float sticker-top-left" data-parallax="24">
+            <!-- Sticker Badges -->
+            <div class="sticker-float sticker-top-left">
               <span class="sticker-emoji">✨</span>
               <div>
-                <strong>122K+</strong>
+                <strong data-stat="youtube.shorts.pdGeLOTKl58.views" data-compact>122K</strong>
                 <small>Top Smile</small>
               </div>
             </div>
 
-            <div class="sticker-float sticker-top-right" data-parallax="-20">
-              <img src="assets/images/food-day13.jpg" alt="Day 13 Wheat Noodles" class="sticker-thumb" />
+            <div class="sticker-float sticker-top-right">
+              <img src="assets/images/food-day13-thumb.webp" alt="Day 13 Wheat Noodles" class="sticker-thumb" width="108" height="108" decoding="async" />
               <div>
                 <strong>Day 13</strong>
                 <small>Food Series</small>
               </div>
             </div>
 
-            <div class="sticker-float sticker-bottom-left" data-parallax="18">
-              <img src="assets/images/yt-avatar.jpg" alt="Yuvathy with mom Bharathy" class="sticker-thumb" />
+            <div class="sticker-float sticker-bottom-left">
+              <img src="assets/images/yt-avatar.webp" alt="Yuvathy with mom Bharathy" class="sticker-thumb" width="280" height="280" decoding="async" />
               <div>
                 <strong>With Bharathy</strong>
                 <small>Mom &amp; Mini-Me</small>
               </div>
             </div>
 
-            <a href="#yuvathy-tech" class="sticker-float sticker-bottom-right sticker-link" data-parallax="-24" data-cursor="yuvathy.in">
-              <img src="assets/images/yuvathy-tech-logo.png" alt="Yuvathy Technologies logo" class="sticker-logo" />
+            <a href="#yuvathy-tech" class="sticker-float sticker-bottom-right sticker-link">
+              <img src="assets/images/yuvathy-tech-logo.webp" alt="Yuvathy Technologies logo" class="sticker-logo" width="350" height="350" decoding="async" />
               <div>
                 <strong>yuvathy.in</strong>
                 <small>Named after me!</small>
@@ -290,29 +279,29 @@
     <section class="marquee-band" id="marquee" aria-label="Highlights ticker">
       <div class="marquee-track track-left">
         <div class="marquee-inner">
-          <span class="m-item"><img src="assets/images/hero-royal-1.jpg" alt="" /> SAYING HI 👋</span>
+          <span class="m-item"><img src="assets/images/hero-royal-1.webp" alt="" loading="lazy" width="160" height="213" decoding="async" /> SAYING HI 👋</span>
           <span class="m-dot">✦</span>
-          <span class="m-item">HER SMILE · 122K VIEWS 🥺🩷</span>
+          <span class="m-item">HER SMILE · <span data-stat="youtube.shorts.pdGeLOTKl58.views" data-compact>122K</span> VIEWS 🥺🩷</span>
           <span class="m-dot">✦</span>
-          <span class="m-item"><img src="assets/images/food-day13.jpg" alt="" /> 30 DAYS BABY FOOD 🍜</span>
+          <span class="m-item"><img src="assets/images/food-day13-thumb.webp" alt="" loading="lazy" width="108" height="108" decoding="async" /> 30 DAYS BABY FOOD 🍜</span>
           <span class="m-dot">✦</span>
           <span class="m-item">DRAMA QUEEN 👑</span>
           <span class="m-dot">✦</span>
-          <span class="m-item"><img src="assets/images/yuvathy-tech-logo.png" alt="" /> NAMED FOR YUVATHY.IN 🚀</span>
+          <span class="m-item"><img src="assets/images/yuvathy-tech-logo.webp" alt="" loading="lazy" width="350" height="350" decoding="async" /> NAMED FOR YUVATHY.IN 🚀</span>
           <span class="m-dot">✦</span>
           <span class="m-item">BENGALURU 🇮🇳</span>
           <span class="m-dot">✦</span>
         </div>
         <div class="marquee-inner" aria-hidden="true">
-          <span class="m-item"><img src="assets/images/hero-royal-1.jpg" alt="" /> SAYING HI 👋</span>
+          <span class="m-item"><img src="assets/images/hero-royal-1.webp" alt="" loading="lazy" width="160" height="213" decoding="async" /> SAYING HI 👋</span>
           <span class="m-dot">✦</span>
-          <span class="m-item">HER SMILE · 122K VIEWS 🥺🩷</span>
+          <span class="m-item">HER SMILE · <span data-stat="youtube.shorts.pdGeLOTKl58.views" data-compact>122K</span> VIEWS 🥺🩷</span>
           <span class="m-dot">✦</span>
-          <span class="m-item"><img src="assets/images/food-day13.jpg" alt="" /> 30 DAYS BABY FOOD 🍜</span>
+          <span class="m-item"><img src="assets/images/food-day13-thumb.webp" alt="" loading="lazy" width="108" height="108" decoding="async" /> 30 DAYS BABY FOOD 🍜</span>
           <span class="m-dot">✦</span>
           <span class="m-item">DRAMA QUEEN 👑</span>
           <span class="m-dot">✦</span>
-          <span class="m-item"><img src="assets/images/yuvathy-tech-logo.png" alt="" /> NAMED FOR YUVATHY.IN 🚀</span>
+          <span class="m-item"><img src="assets/images/yuvathy-tech-logo.webp" alt="" loading="lazy" width="350" height="350" decoding="async" /> NAMED FOR YUVATHY.IN 🚀</span>
           <span class="m-dot">✦</span>
           <span class="m-item">BENGALURU 🇮🇳</span>
           <span class="m-dot">✦</span>
@@ -332,12 +321,12 @@
 
         <div class="bento-grid">
           <!-- Featured Tall Card -->
-          <article class="bento-card bento-featured tilt-card play-short-trigger" data-video-id="pdGeLOTKl58" data-title="Her Smile 🥺🩷 — 122K Views" data-cursor="Watch ▶">
-            <img src="assets/images/portrait-smile.jpg" alt="Baby Yuvathy smiling sweetly in her sleep" loading="lazy" />
+          <article class="bento-card bento-featured play-short-trigger" data-video-id="pdGeLOTKl58" data-title="Her Smile 🥺🩷" role="button" tabindex="0" aria-haspopup="dialog">
+            <img src="assets/images/portrait-smile.webp" alt="Baby Yuvathy smiling sweetly in her sleep" loading="lazy" width="960" height="1400" decoding="async" />
             <div class="card-overlay"></div>
             <div class="card-badges">
-              <span class="badge-fire">🔥 122K Views</span>
-              <span class="badge-glass">2.2K ❤️</span>
+              <span class="badge-fire">🔥 <span data-stat="youtube.shorts.pdGeLOTKl58.views" data-compact>122K</span> Views</span>
+              <span class="badge-glass"><span data-stat="youtube.shorts.pdGeLOTKl58.likes" data-compact>2.2K</span> ❤️</span>
             </div>
             <div class="card-bottom">
               <span class="card-tag">Most Loved</span>
@@ -347,11 +336,11 @@
           </article>
 
           <!-- Card 2 -->
-          <article class="bento-card tilt-card play-short-trigger" data-video-id="fvsRCbZEeFg" data-title="Learning my first social cues 👋 — 19K Views" data-cursor="Watch ▶">
-            <img src="assets/images/hero-wave-1.jpg" alt="Yuvathy practicing waving hi" loading="lazy" />
+          <article class="bento-card play-short-trigger" data-video-id="fvsRCbZEeFg" data-title="Learning my first social cues 👋" role="button" tabindex="0" aria-haspopup="dialog">
+            <img src="assets/images/hero-wave-1.webp" alt="Yuvathy practicing waving hi" loading="lazy" width="720" height="960" decoding="async" />
             <div class="card-overlay"></div>
             <div class="card-badges">
-              <span class="badge-glass">19K Views</span>
+              <span class="badge-glass"><span data-stat="youtube.shorts.fvsRCbZEeFg.views" data-compact>19K</span> Views</span>
             </div>
             <div class="card-bottom">
               <span class="card-tag">Viral Wave</span>
@@ -361,11 +350,11 @@
           </article>
 
           <!-- Card 3 -->
-          <article class="bento-card tilt-card play-short-trigger" data-video-id="KNx0NxODDCo" data-title="Time flies 🥺🩷 — 22K Views" data-cursor="Watch ▶">
-            <img src="assets/images/portrait-standing.jpg" alt="Yuvathy standing tall holding a chair" loading="lazy" />
+          <article class="bento-card play-short-trigger" data-video-id="KNx0NxODDCo" data-title="Time flies 🥺🩷" role="button" tabindex="0" aria-haspopup="dialog">
+            <img src="assets/images/portrait-standing.webp" alt="Yuvathy standing tall holding a chair" loading="lazy" width="720" height="900" decoding="async" />
             <div class="card-overlay"></div>
             <div class="card-badges">
-              <span class="badge-glass">22K Views</span>
+              <span class="badge-glass"><span data-stat="youtube.shorts.KNx0NxODDCo.views" data-compact>22K</span> Views</span>
             </div>
             <div class="card-bottom">
               <span class="card-tag">Standing Tall</span>
@@ -375,11 +364,11 @@
           </article>
 
           <!-- Card 4 -->
-          <article class="bento-card tilt-card play-short-trigger" data-video-id="tu0o9CaqXo0" data-title="Drama queen 👑 — 33K Views" data-cursor="Watch ▶">
-            <img src="assets/images/drama-queen.jpg" alt="Yuvathy playing with colorful rings" loading="lazy" />
+          <article class="bento-card play-short-trigger" data-video-id="tu0o9CaqXo0" data-title="Drama queen 👑" role="button" tabindex="0" aria-haspopup="dialog">
+            <img src="assets/images/drama-queen.webp" alt="Yuvathy playing with colorful rings" loading="lazy" width="800" height="1422" decoding="async" />
             <div class="card-overlay"></div>
             <div class="card-badges">
-              <span class="badge-glass">33K Views</span>
+              <span class="badge-glass"><span data-stat="youtube.shorts.tu0o9CaqXo0.views" data-compact>33K</span> Views</span>
             </div>
             <div class="card-bottom">
               <span class="card-tag">Comedy</span>
@@ -389,11 +378,11 @@
           </article>
 
           <!-- Card 5 -->
-          <article class="bento-card tilt-card play-short-trigger" data-video-id="-mwCMgWf5ME" data-title="Daddy's little princess 💕 — 20K Views" data-cursor="Watch ▶">
-            <img src="assets/images/daddys-princess.jpg" alt="Yuvathy napping beside daddy" loading="lazy" />
+          <article class="bento-card play-short-trigger" data-video-id="-mwCMgWf5ME" data-title="Daddy's little princess 💕" role="button" tabindex="0" aria-haspopup="dialog">
+            <img src="assets/images/daddys-princess.webp" alt="Yuvathy napping beside daddy" loading="lazy" width="404" height="720" decoding="async" />
             <div class="card-overlay"></div>
             <div class="card-badges">
-              <span class="badge-glass">20K Views</span>
+              <span class="badge-glass"><span data-stat="youtube.shorts.-mwCMgWf5ME.views" data-compact>20K</span> Views</span>
             </div>
             <div class="card-bottom">
               <span class="card-tag">Appa &amp; Me</span>
@@ -403,12 +392,12 @@
           </article>
 
           <!-- Card 6 -->
-          <article class="bento-card bento-wide tilt-card play-short-trigger" data-video-id="EF7VCgnlpiI" data-title="My whole world learned to walk 🥹🌎 — 11K Views" data-cursor="Watch ▶">
-            <img src="assets/images/first-steps-wide.jpg" alt="Yuvathy taking her first walking steps" loading="lazy" />
+          <article class="bento-card bento-wide play-short-trigger" data-video-id="EF7VCgnlpiI" data-title="My whole world learned to walk 🥹🌎" role="button" tabindex="0" aria-haspopup="dialog">
+            <img src="assets/images/first-steps-wide.webp" alt="Yuvathy taking her first walking steps" loading="lazy" width="1080" height="640" decoding="async" />
             <div class="card-overlay"></div>
             <div class="card-badges">
               <span class="badge-fire">👣 Milestone</span>
-              <span class="badge-glass">11K Views</span>
+              <span class="badge-glass"><span data-stat="youtube.shorts.EF7VCgnlpiI.views" data-compact>11K</span> Views</span>
             </div>
             <div class="card-bottom">
               <span class="card-tag">First Footsteps</span>
@@ -418,11 +407,11 @@
           </article>
 
           <!-- Card 7 -->
-          <article class="bento-card bento-wide tilt-card play-short-trigger" data-video-id="Hpb8YmUkr7o" data-title="Her little Amma 🩷 — Yuvathy &amp; Bharathy" data-cursor="Watch ▶">
-            <img src="assets/images/little-amma.jpg" alt="Bharathy holding baby Yuvathy in pink beanie" loading="lazy" />
+          <article class="bento-card bento-wide play-short-trigger" data-video-id="Hpb8YmUkr7o" data-title="Her little Amma 🩷 — Yuvathy &amp; Bharathy" role="button" tabindex="0" aria-haspopup="dialog">
+            <img src="assets/images/little-amma.webp" alt="Bharathy holding baby Yuvathy in pink beanie" loading="lazy" width="960" height="648" decoding="async" />
             <div class="card-overlay"></div>
             <div class="card-badges">
-              <span class="badge-glass">Mother &amp; Mini-Me</span>
+              <span class="badge-glass"><span data-stat="youtube.shorts.Hpb8YmUkr7o.views" data-compact>285</span> Views</span>
             </div>
             <div class="card-bottom">
               <span class="card-tag">With Bharathy</span>
@@ -446,76 +435,76 @@
           </div>
 
           <div class="filter-pills" role="tablist" aria-label="Filter menu highlights">
-            <button class="filter-pill is-active" data-filter="all" type="button">All</button>
-            <button class="filter-pill" data-filter="latest" type="button">Latest</button>
-            <button class="filter-pill" data-filter="popular" type="button">Fan Favorites</button>
+            <button class="filter-pill is-active" data-filter="all" type="button" aria-pressed="true">All</button>
+            <button class="filter-pill" data-filter="latest" type="button" aria-pressed="false">Latest</button>
+            <button class="filter-pill" data-filter="popular" type="button" aria-pressed="false">Fan Favorites</button>
           </div>
         </div>
 
         <div class="foodie-rail" id="foodieRail">
-          <article class="food-card tilt-card play-short-trigger" data-category="latest" data-video-id="Da8y5eXYb1Q" data-title="Day 13/30 | Homemade Wheat Noodles 🍜" data-cursor="Taste ▶">
+          <article class="food-card play-short-trigger" data-category="latest" data-video-id="Da8y5eXYb1Q" data-title="Day 13/30 | Homemade Wheat Noodles 🍜" role="button" tabindex="0" aria-haspopup="dialog">
             <div class="food-img-wrap">
-              <img src="assets/images/food-day13.jpg" alt="Yuvathy smiling with Homemade Wheat Noodles" loading="lazy" />
+              <img src="assets/images/food-day13.webp" alt="Yuvathy smiling with Homemade Wheat Noodles" loading="lazy" width="404" height="720" decoding="async" />
               <span class="day-chip">Day 13</span>
             </div>
             <div class="food-meta">
               <h4>Wheat Noodles 🍜</h4>
-              <span>Latest Episode</span>
+              <span><span data-stat="youtube.shorts.Da8y5eXYb1Q.views" data-compact>8K</span> Views</span>
             </div>
           </article>
 
-          <article class="food-card tilt-card play-short-trigger" data-category="latest" data-video-id="lv-Mv871ySg" data-title="Day 12/30 | Pink Dal Rice 🍚🫜 — 5.8K Views" data-cursor="Taste ▶">
+          <article class="food-card play-short-trigger" data-category="latest" data-video-id="lv-Mv871ySg" data-title="Day 12/30 | Pink Dal Rice 🍚🫜" role="button" tabindex="0" aria-haspopup="dialog">
             <div class="food-img-wrap">
-              <img src="assets/images/food-day12.jpg" alt="Yuvathy tasting Pink Dal Rice" loading="lazy" />
+              <img src="assets/images/food-day12.webp" alt="Yuvathy tasting Pink Dal Rice" loading="lazy" width="404" height="720" decoding="async" />
               <span class="day-chip">Day 12</span>
             </div>
             <div class="food-meta">
               <h4>Pink Dal Rice 🍚</h4>
-              <span>5.8K Views</span>
+              <span><span data-stat="youtube.shorts.lv-Mv871ySg.views" data-compact>6.9K</span> Views</span>
             </div>
           </article>
 
-          <article class="food-card tilt-card play-short-trigger" data-category="popular" data-video-id="41chB1nvxdg" data-title="Day 11/30 | Radish Chutney 🫜 — 6.4K Views" data-cursor="Taste ▶">
+          <article class="food-card play-short-trigger" data-category="popular" data-video-id="41chB1nvxdg" data-title="Day 11/30 | Radish Chutney 🫜" role="button" tabindex="0" aria-haspopup="dialog">
             <div class="food-img-wrap">
-              <img src="assets/images/food-day11.jpg" alt="Yuvathy enjoying Radish Chutney with dosa" loading="lazy" />
+              <img src="assets/images/food-day11.webp" alt="Yuvathy enjoying Radish Chutney with dosa" loading="lazy" width="404" height="720" decoding="async" />
               <span class="day-chip">Day 11</span>
             </div>
             <div class="food-meta">
               <h4>Radish Chutney 🥞</h4>
-              <span>6.4K Views</span>
+              <span><span data-stat="youtube.shorts.41chB1nvxdg.views" data-compact>7K</span> Views</span>
             </div>
           </article>
 
-          <article class="food-card tilt-card play-short-trigger" data-category="latest" data-video-id="O5_EtxAyepE" data-title="Day 10/30 | Chicken Rava Kichadi 🍗🍲 — 4.2K Views" data-cursor="Taste ▶">
+          <article class="food-card play-short-trigger" data-category="latest" data-video-id="O5_EtxAyepE" data-title="Day 10/30 | Chicken Rava Kichadi 🍗🍲" role="button" tabindex="0" aria-haspopup="dialog">
             <div class="food-img-wrap">
-              <img src="assets/images/food-day10.jpg" alt="Yuvathy smiling with Chicken Rava Kichadi" loading="lazy" />
+              <img src="assets/images/food-day10.webp" alt="Yuvathy smiling with Chicken Rava Kichadi" loading="lazy" width="404" height="720" decoding="async" />
               <span class="day-chip">Day 10</span>
             </div>
             <div class="food-meta">
               <h4>Chicken Kichadi 🍲</h4>
-              <span>4.2K Views</span>
+              <span><span data-stat="youtube.shorts.O5_EtxAyepE.views" data-compact>4.6K</span> Views</span>
             </div>
           </article>
 
-          <article class="food-card tilt-card play-short-trigger" data-category="popular" data-video-id="kZzx__8e4yw" data-title="Day 9/30 | Banana Oats Muffin 🍌🧁 — 6.1K Views" data-cursor="Taste ▶">
+          <article class="food-card play-short-trigger" data-category="popular" data-video-id="kZzx__8e4yw" data-title="Day 9/30 | Banana Oats Muffin 🍌🧁" role="button" tabindex="0" aria-haspopup="dialog">
             <div class="food-img-wrap">
-              <img src="assets/images/food-day9.jpg" alt="Yuvathy holding steamed Banana Oats Muffin" loading="lazy" />
+              <img src="assets/images/food-day9.webp" alt="Yuvathy holding steamed Banana Oats Muffin" loading="lazy" width="404" height="720" decoding="async" />
               <span class="day-chip">Day 9</span>
             </div>
             <div class="food-meta">
               <h4>Banana Muffins 🧁</h4>
-              <span>6.1K Views</span>
+              <span><span data-stat="youtube.shorts.kZzx__8e4yw.views" data-compact>6.4K</span> Views</span>
             </div>
           </article>
 
-          <article class="food-card tilt-card play-short-trigger" data-category="popular" data-video-id="wC7rXsqd4Yw" data-title="Day 3/30 | Ragi Carrot Pancake 🥞🥕 — 9.6K Views" data-cursor="Taste ▶">
+          <article class="food-card play-short-trigger" data-category="popular" data-video-id="wC7rXsqd4Yw" data-title="Day 3/30 | Ragi Carrot Pancake 🥞🥕" role="button" tabindex="0" aria-haspopup="dialog">
             <div class="food-img-wrap">
-              <img src="assets/images/food-day3.jpg" alt="Yuvathy happily eating Ragi Carrot Pancake" loading="lazy" />
+              <img src="assets/images/food-day3.webp" alt="Yuvathy happily eating Ragi Carrot Pancake" loading="lazy" width="404" height="720" decoding="async" />
               <span class="day-chip">Day 3</span>
             </div>
             <div class="food-meta">
               <h4>Ragi Pancake 🥕</h4>
-              <span>9.6K Views</span>
+              <span><span data-stat="youtube.shorts.wC7rXsqd4Yw.views" data-compact>11K</span> Views</span>
             </div>
           </article>
         </div>
@@ -538,26 +527,26 @@
           </div>
 
           <div class="timeline-grid">
-            <div class="milestone-step play-short-trigger" data-video-id="YVgrBgFfvpo" data-title="Baby Crawling Edition 👶" data-cursor="Watch ▶">
-              <div class="milestone-orb"><img src="assets/images/crawling.jpg" alt="Yuvathy crawling" loading="lazy" /></div>
+            <div class="milestone-step play-short-trigger" data-video-id="YVgrBgFfvpo" data-title="Baby Crawling Edition 👶" role="button" tabindex="0" aria-haspopup="dialog">
+              <div class="milestone-orb"><img src="assets/images/crawling.webp" alt="Yuvathy crawling" loading="lazy" width="300" height="533" decoding="async" /></div>
               <span class="milestone-age">Month 07</span>
               <h4>Crawling Pro 🚼</h4>
             </div>
 
-            <div class="milestone-step play-short-trigger" data-video-id="KNx0NxODDCo" data-title="Standing Tall ✨" data-cursor="Watch ▶">
-              <div class="milestone-orb"><img src="assets/images/portrait-standing.jpg" alt="Yuvathy standing tall" loading="lazy" /></div>
+            <div class="milestone-step play-short-trigger" data-video-id="KNx0NxODDCo" data-title="Standing Tall ✨" role="button" tabindex="0" aria-haspopup="dialog">
+              <div class="milestone-orb"><img src="assets/images/portrait-standing.webp" alt="Yuvathy standing tall" loading="lazy" width="720" height="900" decoding="async" /></div>
               <span class="milestone-age">Month 09</span>
               <h4>Standing Tall 📈</h4>
             </div>
 
-            <div class="milestone-step play-short-trigger" data-video-id="fvsRCbZEeFg" data-title="First Social Cues 👋" data-cursor="Watch ▶">
-              <div class="milestone-orb"><img src="assets/images/hi-waving.jpg" alt="Yuvathy waving hi" loading="lazy" /></div>
+            <div class="milestone-step play-short-trigger" data-video-id="fvsRCbZEeFg" data-title="First Social Cues 👋" role="button" tabindex="0" aria-haspopup="dialog">
+              <div class="milestone-orb"><img src="assets/images/hi-waving.webp" alt="Yuvathy waving hi" loading="lazy" width="300" height="533" decoding="async" /></div>
               <span class="milestone-age">Month 10</span>
               <h4>Waving Hi 👋</h4>
             </div>
 
-            <div class="milestone-step play-short-trigger" data-video-id="EF7VCgnlpiI" data-title="First Footsteps 👣" data-cursor="Watch ▶">
-              <div class="milestone-orb"><img src="assets/images/first-steps.jpg" alt="Yuvathy taking first steps" loading="lazy" /></div>
+            <div class="milestone-step play-short-trigger" data-video-id="EF7VCgnlpiI" data-title="First Footsteps 👣" role="button" tabindex="0" aria-haspopup="dialog">
+              <div class="milestone-orb"><img src="assets/images/first-steps.webp" alt="Yuvathy taking first steps" loading="lazy" width="300" height="533" decoding="async" /></div>
               <span class="milestone-age">1+ Year</span>
               <h4>First Steps 👣</h4>
             </div>
@@ -577,7 +566,7 @@
           <div class="tech-grid">
             <div class="tech-copy">
               <div class="tech-brand-row">
-                <img src="assets/images/yuvathy-tech-logo.png" alt="Yuvathy Technologies Symbol" class="tech-logo-lg" />
+                <img src="assets/images/yuvathy-tech-logo.webp" alt="Yuvathy Technologies Symbol" class="tech-logo-lg" loading="lazy" width="350" height="350" decoding="async" />
                 <div class="tech-origin-pill">
                   <span>Born in Madurai → Based in Bengaluru</span>
                 </div>
@@ -593,18 +582,18 @@
               </p>
 
               <div class="tech-actions">
-                <a href="https://yuvathy.in" target="_blank" rel="noopener noreferrer" class="btn-tech magnetic" data-cursor="Visit ↗">
+                <a href="https://yuvathy.in" target="_blank" rel="noopener noreferrer" class="btn-tech">
                   <span>Visit Yuvathy.in</span>
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
                 </a>
-                <a href="https://wa.me/917418177976" target="_blank" rel="noopener noreferrer" class="btn-glass magnetic" data-cursor="Chat 💬">
+                <a href="https://wa.me/917418177976" target="_blank" rel="noopener noreferrer" class="btn-glass">
                   <span>Talk to Mom &amp; Dad</span>
                 </a>
               </div>
             </div>
 
             <div class="tech-cards-stack">
-              <a href="https://yuvathy.in/services/website-development/" target="_blank" rel="noopener noreferrer" class="tech-mini-card tilt-card" data-cursor="Websites ↗">
+              <a href="https://yuvathy.in/services/website-development/" target="_blank" rel="noopener noreferrer" class="tech-mini-card">
                 <div class="tech-card-icon">🌐</div>
                 <div>
                   <h4>Business Websites</h4>
@@ -613,7 +602,7 @@
                 <span class="tech-arrow">↗</span>
               </a>
 
-              <a href="https://yuvathy.in/services/custom-software-development/" target="_blank" rel="noopener noreferrer" class="tech-mini-card tilt-card" data-cursor="Software ↗">
+              <a href="https://yuvathy.in/services/custom-software-development/" target="_blank" rel="noopener noreferrer" class="tech-mini-card">
                 <div class="tech-card-icon">⚡</div>
                 <div>
                   <h4>Custom Software &amp; OS</h4>
@@ -622,7 +611,7 @@
                 <span class="tech-arrow">↗</span>
               </a>
 
-              <a href="https://yuvathy.in/services/accounting-compliance/" target="_blank" rel="noopener noreferrer" class="tech-mini-card tilt-card" data-cursor="GST & Tax ↗">
+              <a href="https://yuvathy.in/services/accounting-compliance/" target="_blank" rel="noopener noreferrer" class="tech-mini-card">
                 <div class="tech-card-icon">📊</div>
                 <div>
                   <h4>Accounting, GST &amp; Tax</h4>
@@ -632,7 +621,7 @@
               </a>
 
               <div class="tech-signature">
-                <img src="assets/images/yt-avatar.jpg" alt="Yuvathy with Bharathy" />
+                <img src="assets/images/yt-avatar.webp" alt="Yuvathy with Bharathy" loading="lazy" width="280" height="280" decoding="async" />
                 <span>“Powered by tiny giggles &amp; clean code.” — <strong>me.yuvathy.in × yuvathy.in</strong></span>
               </div>
             </div>
@@ -648,24 +637,28 @@
       <div class="container">
         <div class="social-grid">
           <!-- YouTube Portal -->
-          <a href="https://www.youtube.com/@YuvathyWithBharathy" target="_blank" rel="noopener noreferrer" class="social-portal portal-yt tilt-card magnetic" data-cursor="YouTube ▶">
+          <a href="https://www.youtube.com/@yuvathy_with_bharathy" target="_blank" rel="noopener noreferrer" class="social-portal portal-yt">
             <div class="portal-head">
-              <img src="assets/images/yt-avatar.jpg" alt="Yuvathy With Bharathy YouTube" class="portal-avatar" />
+              <img src="assets/images/yt-avatar.webp" alt="Yuvathy With Bharathy YouTube" class="portal-avatar" loading="lazy" width="280" height="280" decoding="async" />
               <span class="platform-pill yt-pill">YouTube Shorts</span>
             </div>
             <h3>Yuvathy With Bharathy</h3>
-            <p>@yuvathy_with_bharathy · 34 Shorts · 289K+ Views</p>
+            <p><span data-stat="youtube.subscribers">393</span> subscribers · <span data-stat="youtube.uploads">39</span> videos · <span data-stat="youtube.views">319,487</span> views<br />
+              <small><time data-stat="youtube.checkedAt" datetime="2026-12-14">Updated Dec 14, 2026</time></small>
+            </p>
             <span class="portal-cta">Watch &amp; Subscribe ↗</span>
           </a>
 
           <!-- Instagram Portal -->
-          <a href="https://www.instagram.com/yuvathy_with_bharathy/" target="_blank" rel="noopener noreferrer" class="social-portal portal-ig tilt-card magnetic" data-cursor="Instagram ↗">
+          <a href="https://www.instagram.com/yuvathy_with_bharathy/" target="_blank" rel="noopener noreferrer" class="social-portal portal-ig">
             <div class="portal-head">
-              <img src="assets/images/ig-avatar.jpg" alt="Yuvathy Instagram" class="portal-avatar" />
+              <img src="assets/images/ig-avatar.jpg" alt="Yuvathy Instagram" class="portal-avatar" loading="lazy" width="150" height="150" decoding="async" />
               <span class="platform-pill ig-pill">Instagram Reels</span>
             </div>
             <h3>Yuvathy ♠️</h3>
-            <p>@yuvathy_with_bharathy · 573+ Followers · Bengaluru</p>
+            <p>@yuvathy_with_bharathy · <span data-stat="instagram.followers">881</span> followers<br />
+              <small><time data-stat="instagram.checkedAt" datetime="2026-12-14">Updated Dec 14, 2026</time></small>
+            </p>
             <span class="portal-cta">Follow Daily Reels ↗</span>
           </a>
 
@@ -673,13 +666,13 @@
           <div class="social-portal portal-cheer" id="cheerCard">
             <div class="portal-head">
               <div class="cheer-avatar-stack">
-                <img src="assets/images/hero-royal-1.jpg" alt="Yuvathy smiling" />
+                <img src="assets/images/hero-royal-1.webp" alt="Yuvathy smiling" loading="lazy" width="160" height="213" decoding="async" />
               </div>
               <span class="platform-pill cheer-pill">Live Fan Counter</span>
             </div>
             <h3>Send Yuvathy a Hi-5! 🙌</h3>
             <p><strong id="totalWavesDisplay">128</strong> waves sent so far</p>
-            <button type="button" class="btn-cheer magnetic" id="bigCheerBtn" data-cursor="High-5! 🙌">
+            <button type="button" class="btn-cheer" id="bigCheerBtn">
               <span>Tap to Cheer ✨</span>
             </button>
           </div>
@@ -692,11 +685,11 @@
   <footer class="site-footer">
     <div class="container footer-row">
       <div class="footer-left">
-        <img src="assets/images/ig-avatar.jpg" alt="" class="footer-pic" />
+        <img src="assets/images/ig-avatar.jpg" alt="" class="footer-pic" loading="lazy" width="150" height="150" decoding="async" />
         <span><strong>me.yuvathy.in</strong> · Bengaluru 🇮🇳</span>
       </div>
       <div class="footer-links">
-        <a href="https://www.youtube.com/@YuvathyWithBharathy" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.youtube.com/@yuvathy_with_bharathy" target="_blank" rel="noopener noreferrer">YouTube</a>
         <a href="https://www.instagram.com/yuvathy_with_bharathy/" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://yuvathy.in" target="_blank" rel="noopener noreferrer" class="footer-tech-link">
           Built by <strong>Yuvathy Technologies</strong> ↗
@@ -706,25 +699,19 @@
   </footer>
 
   <!-- Video Lightbox Modal for YouTube Shorts -->
-  <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
-    <div class="modal-backdrop" id="modalBackdrop"></div>
+  <dialog class="video-modal" id="videoModal" aria-labelledby="modalTitle">
     <div class="modal-shell">
       <div class="modal-bar">
         <h3 id="modalTitle">Watching Short</h3>
         <div class="modal-bar-actions">
           <a id="modalYoutubeLink" href="#" target="_blank" rel="noopener noreferrer" class="modal-ext-btn">Open on YouTube ↗</a>
-          <button type="button" class="modal-close" id="modalClose" aria-label="Close video">✕</button>
+          <button type="button" class="modal-close" id="modalClose" aria-label="Close video" autofocus>✕</button>
         </div>
       </div>
       <div class="modal-frame-wrap">
-        <iframe id="modalIframe" src="" title="YouTube Short player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <iframe id="modalIframe" title="YouTube Short player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
       </div>
     </div>
-  </div>
-
-  <!-- GSAP 3 + ScrollTrigger -->
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script src="app.js"></script>
+  </dialog>
 </body>
 </html>
